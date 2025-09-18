@@ -1,2 +1,2 @@
 # PraticingGitHub
-Author manogya hatsha bajracharya
+Author manogya hatsha bajracharya (Kupondole)
